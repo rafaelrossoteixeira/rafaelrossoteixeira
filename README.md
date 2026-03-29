@@ -32,7 +32,7 @@ Analytical profile, problem-solving driven, and genuinely committed to continuou
 `PostgreSQL`
 
 **Tools & Workflow**
-`Git` `GitHub` `Jupyter Notebook` `Google Colab` `Flow`
+`Git` `GitHub` `Jupyter Notebook` `Google Colab`
 
 ---
 
