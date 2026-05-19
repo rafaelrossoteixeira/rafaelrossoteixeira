@@ -2,7 +2,7 @@
 
 **Junior Data Scientist** | Python · SQL · Machine Learning · EDA
 
-Santa Catarina, Brazil · [LinkedIn](https://www.linkedin.com/in/rafael-rosso-teixeira) · [rafaelrossoteixeira@outlook.com](mailto:rafaelrossoteixeira@outlook.com)
+Lower Saxony, Germany · [LinkedIn](https://www.linkedin.com/in/rafael-rosso-teixeira) · [rafaelrossoteixeira@outlook.com](mailto:rafaelrossoteixeira@outlook.com)
 
 ---
 
